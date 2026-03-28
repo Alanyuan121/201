@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>201宿舍杯足球赛 - 官方网站</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+
+        /* 顶部导航 */
+        header {
+            background-color: #0d6efd;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav {
+            margin-top: 15px;
+        }
+
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* 主体容器 */
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* 板块样式 */
+        .section {
+            margin-bottom: 50px;
+            padding: 30px;
+            border-radius: 12px;
+            background: #f8f9fa;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+
+        .section h2 {
+            color: #0d6efd;
+            margin-bottom: 20px;
+            border-left: 5px solid #0d6efd;
+            padding-left: 10px;
+        }
+
+        .section p {
+            line-height: 1.8;
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        /* 比赛进度表格 */
+        .match-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .match-table th, .match-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        .match-table th {
+            background-color: #0d6efd;
+            color: white;
+        }
+
+        .match-table tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        /* 报名表单 */
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        .btn {
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #0b5ed7;
+        }
+
+        /* 底部 */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #0d6efd;
+            color: white;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 顶部导航栏 -->
+    <header>
+        <h1>201宿舍杯足球赛</h1>
+        <div class="nav">
+            <a href="#intro">赛事介绍</a>
+            <a href="#progress">第一届进度</a>
+            <a href="#register">下一届报名</a>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- 赛事介绍 -->
+        <div class="section" id="intro">
+            <h2>🏆 201宿舍杯足球赛 - 赛事介绍</h2>
+            <p>我们的比赛是为了同学们营造良好的足球氛围 提升实力 与图一乐</p>
+            <p>比赛采用一人一队的规则 不论技术高低 只求相互学习</p>
+            
+        </div>
+
+        <!-- 第一届比赛进度 -->
+        <div class="section" id="progress">
+            <h2>📊 第一届 201宿舍杯 - 比赛进度</h2>
+            <p>第一届比赛已正式开赛，共有4支队伍参赛，赛程紧凑精彩！</p>
+            
+            <table class="match-table">
+                <tr>
+                    <th>BO1上半区</th>
+                    <th>3/25</th>
+                    <th>张恩溪 vs 张乐颀长</th>
+                    <th>5比4</th>
+                    <th>已结束</th>
+                </tr>
+                <tr>
+                    <td>BO1下半区</td>
+                    <td>3/5</td>
+                    <td>赵航禹丞 VS 高梓航</td>
+                    <td>16比2</td>
+                    <td>已结束</td>
+                </tr>
+                <tr>
+                    <td>BO2(胜者FINAL)</td>
+                    <td>3/26</td>
+                    <td>张乐颀 VS 赵航禹丞</td>
+                    <td>11比10</td>
+                    <td>已结束</td>
+                </tr>
+                <tr>
+                    <td>BO3</td>
+                    <td>3/26</td>
+                    <td>张恩溪 VS 高梓航</td>
+                    <td>10比5</td>
+                    <td>已结束</td>
+                </tr>
+                <tr>
+                    <td>B03(胜者FINAL)</td>
+                    <td>3/26</td>
+                    <td>张乐颀 VS 张恩溪</td>
+                    <td>3比0</td>
+                    <td>已结束</td>
+                </tr>
+                <tr>
+                    <td>final</td>
+                    <td>3/29</td>
+                    <td>张乐颀 VS 赵航禹丞</td>
+                    <td>-</td>
+                    <td>敬请期待</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- 下一届报名 -->
+        <div class="section" id="register">
+            <h2>📝 第二届 201宿舍杯 - 报名通道</h2>
+            <p>第二届201宿舍杯足球赛报名正式开启欢迎各宿舍同学报名</p>
+            
+
+            <form>
+                <div class="form-group">
+                    <label>报名人</label>
+                    <input type="text" placeholder="请输入你的名字" required>
+                </div>               
+                <div class="form-group">
+                    <label>队伍简介（可选）</label>
+                    <textarea rows="3" placeholder="简单介绍一下你们的队伍吧~"></textarea>
+                </div>
+                <button type="submit" class="btn">提交报名</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- 底部 -->
+    <footer>
+        <p>201宿舍杯足球赛 © 2026 官方网站</p>
+    </footer>
+
+</body>
+</html>
